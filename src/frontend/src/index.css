@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Navy primary: #0F2A44 → oklch ~0.26 0.07 243 */
+    --primary: 0.26 0.07 243;
+    --primary-foreground: 0.98 0 0;
+
+    /* Teal accent: #1AA6A3 → oklch ~0.65 0.12 192 */
+    --accent: 0.65 0.12 192;
+    --accent-foreground: 0.98 0 0;
+
+    /* Light gray background: #F3F6FA → oklch ~0.97 0.01 243 */
+    --background: 0.97 0.01 243;
+    --foreground: 0.18 0.04 243;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.04 243;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.04 243;
+
+    --secondary: 0.93 0.02 243;
+    --secondary-foreground: 0.26 0.07 243;
+
+    --muted: 0.93 0.02 243;
+    --muted-foreground: 0.52 0.04 243;
+
+    --border: 0.88 0.02 243;
+    --input: 0.88 0.02 243;
+    --ring: 0.65 0.12 192;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Gold for stars: #F4B400 → oklch ~0.82 0.17 85 */
+    --star: 0.82 0.17 85;
+
+    --chart-1: 0.65 0.12 192;
+    --chart-2: 0.26 0.07 243;
+    --chart-3: 0.82 0.17 85;
+    --chart-4: 0.6 0.118 184.704;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.26 0.07 243;
+    --sidebar-foreground: 0.98 0 0;
+    --sidebar-primary: 0.65 0.12 192;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.32 0.08 243;
+    --sidebar-accent-foreground: 0.98 0 0;
+    --sidebar-border: 0.35 0.06 243;
+    --sidebar-ring: 0.65 0.12 192;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
